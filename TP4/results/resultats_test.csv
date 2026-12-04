@@ -1,0 +1,7 @@
+Algorithme;Fichier_Data;n;Temps(s);Statut
+Tri par bulles;test.txt;20000;1.638000;OK
+Tri par bulles optimise;test.txt;20000;1.516000;OK
+Tri gnome;test.txt;20000;1.955000;OK
+Tri par distribution;test.txt;20000;0.009000;OK
+Tri rapide;test.txt;20000;0.003000;OK
+Tri par tas;test.txt;20000;0.001000;OK
