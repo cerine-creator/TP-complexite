@@ -57,7 +57,7 @@ void multiply(double **A, double **B, double **C, int n, int m, int p) {
 }
 
 void exercice1() {
-    int tailles[] = {100, 200, 400, 600, 800, 1000, 2000};
+    int tailles[] = {100, 200, 400, 600, 800, 1000, 2000,4000,6000,8000};
     int nb = 7;
 
     FILE *out = fopen("../data/resultats_exo1.csv", "w");
@@ -130,7 +130,7 @@ int sousMat2(double **A, int n, int m, double **B, int n2, int m2) {
 }
 
 void exercice2() {
-    int tailles[] = {100, 200, 400, 600, 800, 1000, 2000};
+    int tailles[] = {100, 200, 400, 600, 800, 1000, 2000,4000,6000,8000};
     int nb = 7;
     int petits[] = {10, 20, 30, 40, 50};      
     int grands[] = {100, 200, 300, 400, 500};   

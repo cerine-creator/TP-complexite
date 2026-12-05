@@ -1,7 +1,0 @@
-Algorithme;n;Temps(s);Statut
-Tri par bulles;20000;1.9990;OK
-Tri par bulles optimise;20000;3.8220;OK
-Tri gnome;20000;1.9370;OK
-Tri par distribution;20000;0.0020;OK
-Tri rapide;20000;0.0040;OK
-Tri par tas;20000;0.0030;OK

@@ -1,6 +1,6 @@
 # Algorithme : Tri gnome
 # Fichier data : test.txt
-# Taille n : 20000 | Temps : 1.955000 s | Statut : OK
+# Taille n : 20000 | Temps : 0.792000 s | Statut : OK
 50 117 201 224 261 288 364 382 411 411
 413 424 453 472 476 477 490 493 624 686
 702 704 744 790 810 824 877 886 890 894
